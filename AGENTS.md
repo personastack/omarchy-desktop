@@ -32,3 +32,7 @@ The project is a public work in progress. Eric authorized host-independent imple
 - For Go changes, use `gopls` before source searches. Run focused tests in the owning Go package with parallelism set to the available cores.
 - Native Cua, Hyprland window, Secret Service and graphical-session claims require acceptance on the exact supported Omarchy profile. Mocks and WSL do not prove those claims.
 - Keep credentials out of logs, renderer state, command arguments, MCP content and committed files.
+
+## Environment reference
+
+Keep [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md) aligned in the same change as owned environment readers, helper inputs, generated child bindings, defaults and workflow mappings. Document names and behavior without credential values.

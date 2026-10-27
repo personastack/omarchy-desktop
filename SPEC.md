@@ -1,5 +1,7 @@
 # PersonaStack for Omarchy specification
 
+Environment-variable reference: [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md).
+
 ## Purpose
 
 Provide a desktop client for PersonaStack on Omarchy with the complete user-visible functionality of `macos-desktop`.
